@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+  <title>Vecchio Vivaio | Botanical Bar — Genzano di Roma</title>
+  <meta name="description" content="Vecchio Vivaio, Botanical Bar a Genzano di Roma. Dalla colazione alla sera: un luogo in cui incontrarsi, un luogo in cui fermarsi. Nuova apertura 2026." />
+  <meta name="keywords" content="Vecchio Vivaio, Botanical Bar, Genzano di Roma, aperitivo, colazione, bar, ristorante" />
+  <meta name="robots" content="index, follow" />
+  <meta name="theme-color" content="#FAF6F0" />
+  <link rel="canonical" href="https://vecchiovivaio.it/" />
+  <link rel="icon" type="image/jpeg" href="./assets/logo.jpg" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Vecchio Vivaio | Botanical Bar" />
+  <meta property="og:description" content="Dalla colazione alla sera: un luogo in cui incontrarsi, un luogo in cui fermarsi. Genzano di Roma — Nuova apertura 2026." />
+  <meta property="og:image" content="./assets/logo.jpg" />
+  <meta property="og:locale" content="it_IT" />
+  <meta name="twitter:card" content="summary" />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Restaurant",
+    "name": "Vecchio Vivaio",
+    "servesCuisine": "Bar botanico",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "Via Emilia Romagna 39",
+      "addressLocality": "Genzano di Roma",
+      "addressCountry": "IT"
+    },
+    "image": "./assets/logo.jpg"
+  }
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <style>
+    body { margin: 0; -webkit-font-smoothing: antialiased; text-wrap: pretty; }
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    a { color: inherit; }
+  </style>
+</helmet>
+
+<template id="__bundler_thumbnail">
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+    <rect width="100" height="100" fill="#8B4A24"/>
+    <g stroke="#FAF6F0" stroke-width="4" fill="none" stroke-linecap="round" stroke-linejoin="round">
+      <rect x="42" y="18" width="16" height="16" rx="3" transform="rotate(45 50 26)"/>
+      <path d="M50 34 L50 82 M50 44 L36 56 M50 44 L64 56 M50 58 L36 70 M50 58 L64 70"/>
+    </g>
+  </svg>
+</template>
+
+<div style="background:#FAF6F0; min-height:100vh; font-family:'Manrope',sans-serif; color:#241A12; overflow-x:hidden;">
+
+  <nav style="position:fixed; top:0; left:0; right:0; z-index:50; display:flex; align-items:center; justify-content:space-between; gap:16px; padding:clamp(10px,2vw,16px) clamp(16px,4vw,40px); background:rgba(250,246,240,0.6); backdrop-filter:blur(20px) saturate(160%); -webkit-backdrop-filter:blur(20px) saturate(160%); border-bottom:1px solid rgba(139,74,36,0.12);">
+    <a href="#top" style="display:flex; align-items:center; gap:10px; text-decoration:none;">
+      <img src="./assets/logo.jpg" alt="Vecchio Vivaio logo" style="width:34px; height:34px; border-radius:10px; object-fit:cover; box-shadow:0 2px 8px rgba(139,74,36,0.25);" />
+      <span style="font-family:'Cormorant Garamond',serif; font-size:19px; font-weight:600; letter-spacing:0.04em; color:#241A12;">VECCHIO VIVAIO</span>
+    </a>
+    <div style="display:flex; align-items:center; gap:clamp(10px,2vw,22px);">
+      <a href="#chi-siamo" style="display:none;"></a>
+      <a href="{{ telHref }}" style="font-size:clamp(12px,1.6vw,14px); font-weight:600; color:#8B4A24; text-decoration:none; white-space:nowrap;" style-hover="color:#6E3A1C;">{{ phoneDisplay }}</a>
+    </div>
+  </nav>
+
+  <section id="top" style="position:relative; min-height:100svh; display:flex; flex-direction:column; align-items:center; justify-content:center; text-align:center; padding:clamp(100px,16vw,140px) clamp(20px,5vw,40px) clamp(40px,6vw,60px); gap:clamp(18px,3vw,28px);">
+    <div style="position:absolute; inset:0; z-index:-1; background:radial-gradient(60% 50% at 50% 20%, rgba(139,74,36,0.14), rgba(250,246,240,0) 70%), radial-gradient(50% 40% at 80% 80%, rgba(139,74,36,0.08), rgba(250,246,240,0) 70%);"></div>
+
+    <div style="display:inline-flex; align-items:center; gap:8px; padding:8px 18px; border-radius:999px; background:rgba(255,255,255,0.55); backdrop-filter:blur(16px); border:1px solid rgba(139,74,36,0.25); box-shadow:0 4px 18px rgba(139,74,36,0.08);">
+      <span style="width:6px; height:6px; border-radius:50%; background:#8B4A24;"></span>
+      <span style="font-size:clamp(11px,1.4vw,13px); font-weight:700; letter-spacing:0.12em; color:#8B4A24;">NUOVA APERTURA 2026</span>
+    </div>
+
+    <img src="./assets/logo.jpg" alt="Vecchio Vivaio" style="width:clamp(64px,10vw,96px); height:clamp(64px,10vw,96px); border-radius:22px; object-fit:cover; box-shadow:0 12px 30px rgba(139,74,36,0.28);" />
+
+    <h1 style="margin:0; font-family:'Cormorant Garamond',serif; font-weight:600; font-size:clamp(40px,9vw,84px); line-height:1.02; letter-spacing:0.01em; color:#241A12;">VECCHIO VIVAIO</h1>
+    <p style="margin:0; font-size:clamp(13px,1.8vw,16px); font-weight:700; letter-spacing:0.32em; color:#8B4A24; text-transform:uppercase;">Botanical Bar</p>
+
+    <p style="margin:0; max-width:560px; font-family:'Cormorant Garamond',serif; font-style:italic; font-size:clamp(17px,2.4vw,23px); line-height:1.5; color:#4A3626;">Dalla colazione alla sera: un luogo in cui incontrarsi, un luogo in cui fermarsi.</p>
+
+    <sc-if value="{{ showCountdown }}" hint-placeholder-val="{{ true }}">
+      <div style="display:flex; flex-wrap:wrap; justify-content:center; gap:clamp(10px,2vw,16px); margin-top:8px;">
+        <div style="min-width:76px; padding:14px 10px; border-radius:16px; background:rgba(255,255,255,0.5); backdrop-filter:blur(18px); border:1px solid rgba(255,255,255,0.7); box-shadow:0 8px 24px rgba(139,74,36,0.1);">
+          <div style="font-family:'Cormorant Garamond',serif; font-size:clamp(24px,4vw,34px); font-weight:600; color:#241A12; line-height:1;">{{ countdown.days }}</div>
+          <div style="font-size:10px; letter-spacing:0.14em; color:#8B4A24; margin-top:4px; text-transform:uppercase;">Giorni</div>
+        </div>
+        <div style="min-width:76px; padding:14px 10px; border-radius:16px; background:rgba(255,255,255,0.5); backdrop-filter:blur(18px); border:1px solid rgba(255,255,255,0.7); box-shadow:0 8px 24px rgba(139,74,36,0.1);">
+          <div style="font-family:'Cormorant Garamond',serif; font-size:clamp(24px,4vw,34px); font-weight:600; color:#241A12; line-height:1;">{{ countdown.hours }}</div>
+          <div style="font-size:10px; letter-spacing:0.14em; color:#8B4A24; margin-top:4px; text-transform:uppercase;">Ore</div>
+        </div>
+        <div style="min-width:76px; padding:14px 10px; border-radius:16px; background:rgba(255,255,255,0.5); backdrop-filter:blur(18px); border:1px solid rgba(255,255,255,0.7); box-shadow:0 8px 24px rgba(139,74,36,0.1);">
+          <div style="font-family:'Cormorant Garamond',serif; font-size:clamp(24px,4vw,34px); font-weight:600; color:#241A12; line-height:1;">{{ countdown.minutes }}</div>
+          <div style="font-size:10px; letter-spacing:0.14em; color:#8B4A24; margin-top:4px; text-transform:uppercase;">Minuti</div>
+        </div>
+        <div style="min-width:76px; padding:14px 10px; border-radius:16px; background:rgba(255,255,255,0.5); backdrop-filter:blur(18px); border:1px solid rgba(255,255,255,0.7); box-shadow:0 8px 24px rgba(139,74,36,0.1);">
+          <div style="font-family:'Cormorant Garamond',serif; font-size:clamp(24px,4vw,34px); font-weight:600; color:#241A12; line-height:1;">{{ countdown.seconds }}</div>
+          <div style="font-size:10px; letter-spacing:0.14em; color:#8B4A24; margin-top:4px; text-transform:uppercase;">Secondi</div>
+        </div>
+      </div>
+    </sc-if>
+
+    <div style="display:flex; flex-wrap:wrap; justify-content:center; gap:clamp(10px,2vw,14px); margin-top:clamp(6px,1.5vw,10px);">
+      <a href="{{ telHref }}" style="padding:14px 30px; border-radius:999px; background:#8B4A24; color:#FAF6F0; font-size:clamp(13px,1.6vw,15px); font-weight:700; text-decoration:none; box-shadow:0 10px 26px rgba(139,74,36,0.32); transition:transform 0.2s ease;" style-hover="transform:translateY(-2px); background:#7A4020;">Chiama ora</a>
+      <a href="{{ mapsHref }}" target="_blank" rel="noopener" style="padding:14px 26px; border-radius:999px; background:rgba(255,255,255,0.5); backdrop-filter:blur(16px); border:1px solid rgba(139,74,36,0.28); color:#5A3E28; font-size:clamp(13px,1.6vw,15px); font-weight:600; text-decoration:none;" style-hover="background:rgba(255,255,255,0.75);">Via Emilia Romagna 39 · Genzano di Roma</a>
+    </div>
+  </section>
+
+  <section id="chi-siamo" style="max-width:1080px; margin:0 auto; padding:clamp(60px,10vw,120px) clamp(20px,5vw,40px);">
+    <div style="max-width:680px; margin:0 auto; text-align:center; display:flex; flex-direction:column; align-items:center; gap:14px;">
+      <span style="font-size:12px; font-weight:700; letter-spacing:0.2em; color:#8B4A24; text-transform:uppercase;">Il Concept</span>
+      <h2 style="margin:0; font-family:'Cormorant Garamond',serif; font-weight:600; font-size:clamp(30px,5vw,48px); line-height:1.1; color:#241A12;">Un giardino botanico<br/>nel cuore di Genzano</h2>
+      <p style="margin:0; font-size:clamp(15px,1.8vw,17px); line-height:1.7; color:#4A3626;">Vecchio Vivaio nasce come luogo di passaggio e di sosta: un bar botanico dove il verde, la luce naturale e i materiali grezzi accompagnano le ore della giornata, dalla prima colazione fino a sera. Un posto pensato per chi cerca calma, qualità e conversazione.</p>
+    </div>
+
+    <div style="display:grid; grid-template-columns:repeat(auto-fit,minmax(220px,1fr)); gap:clamp(14px,2.5vw,22px); margin-top:clamp(40px,6vw,64px);">
+      <div style="padding:clamp(24px,3vw,32px); border-radius:20px; background:rgba(255,255,255,0.55); backdrop-filter:blur(18px); border:1px solid rgba(255,255,255,0.7); box-shadow:0 10px 30px rgba(139,74,36,0.08); display:flex; flex-direction:column; gap:10px;">
+        <span style="font-family:'Cormorant Garamond',serif; font-size:15px; font-weight:600; letter-spacing:0.08em; color:#8B4A24; text-transform:uppercase;">Colazione</span>
+        <p style="margin:0; font-size:15px; line-height:1.6; color:#4A3626;">Il risveglio con calma, tra profumo di caffè e prodotti da forno.</p>
+      </div>
+      <div style="padding:clamp(24px,3vw,32px); border-radius:20px; background:rgba(255,255,255,0.55); backdrop-filter:blur(18px); border:1px solid rgba(255,255,255,0.7); box-shadow:0 10px 30px rgba(139,74,36,0.08); display:flex; flex-direction:column; gap:10px;">
+        <span style="font-family:'Cormorant Garamond',serif; font-size:15px; font-weight:600; letter-spacing:0.08em; color:#8B4A24; text-transform:uppercase;">Aperitivo</span>
+        <p style="margin:0; font-size:15px; line-height:1.6; color:#4A3626;">Cocktail botanici e piccoli assaggi, tra amici o dopo il lavoro.</p>
+      </div>
+      <div style="padding:clamp(24px,3vw,32px); border-radius:20px; background:rgba(255,255,255,0.55); backdrop-filter:blur(18px); border:1px solid rgba(255,255,255,0.7); box-shadow:0 10px 30px rgba(139,74,36,0.08); display:flex; flex-direction:column; gap:10px;">
+        <span style="font-family:'Cormorant Garamond',serif; font-size:15px; font-weight:600; letter-spacing:0.08em; color:#8B4A24; text-transform:uppercase;">Sera</span>
+        <p style="margin:0; font-size:15px; line-height:1.6; color:#4A3626;">Luci basse e atmosfera raccolta, per chiudere la giornata con stile.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contatti" style="padding:0 clamp(20px,5vw,40px) clamp(70px,10vw,120px);">
+    <div style="max-width:900px; margin:0 auto; border-radius:28px; background:rgba(255,255,255,0.55); backdrop-filter:blur(24px) saturate(160%); border:1px solid rgba(255,255,255,0.7); box-shadow:0 24px 60px rgba(139,74,36,0.12); padding:clamp(28px,5vw,56px); display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:clamp(24px,4vw,40px);">
+      <div style="display:flex; flex-direction:column; gap:12px;">
+        <span style="font-size:12px; font-weight:700; letter-spacing:0.2em; color:#8B4A24; text-transform:uppercase;">Dove trovarci</span>
+        <p style="margin:0; font-family:'Cormorant Garamond',serif; font-size:clamp(20px,2.6vw,26px); color:#241A12;">Via Emilia Romagna 39<br/>Genzano di Roma</p>
+        <a href="{{ mapsHref }}" target="_blank" rel="noopener" style="display:inline-flex; width:fit-content; align-items:center; gap:6px; margin-top:4px; font-size:14px; font-weight:600; color:#8B4A24; text-decoration:none;" style-hover="color:#6E3A1C;">Apri in Maps →</a>
+      </div>
+      <div style="display:flex; flex-direction:column; gap:12px;">
+        <span style="font-size:12px; font-weight:700; letter-spacing:0.2em; color:#8B4A24; text-transform:uppercase;">Contatti</span>
+        <a href="{{ telHref }}" style="font-family:'Cormorant Garamond',serif; font-size:clamp(20px,2.6vw,26px); color:#241A12; text-decoration:none;" style-hover="color:#8B4A24;">{{ phoneDisplay }}</a>
+        <p style="margin:0; font-size:14px; color:#6E5A48;">Orari in arrivo con l'apertura.</p>
+      </div>
+    </div>
+  </section>
+
+  <footer style="padding:clamp(24px,4vw,32px) clamp(20px,5vw,40px); border-top:1px solid rgba(139,74,36,0.14); display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:12px;">
+    <div style="display:flex; align-items:center; gap:10px;">
+      <img src="./assets/logo.jpg" alt="Vecchio Vivaio" style="width:24px; height:24px; border-radius:7px; object-fit:cover;" />
+      <span style="font-size:13px; color:#6E5A48;">© {{ year }} Vecchio Vivaio · Genzano di Roma</span>
+    </div>
+    <span style="font-size:12px; color:#8B7460;">Botanical Bar</span>
+  </footer>
+
+</div>
+
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props="{&quot;$preview&quot;: {&quot;width&quot;: 430, &quot;height&quot;: 900}, &quot;phoneNumber&quot;: {&quot;editor&quot;: &quot;text&quot;, &quot;default&quot;: &quot;+39 06 123 4567&quot;, &quot;tsType&quot;: &quot;string&quot;}, &quot;openingDate&quot;: {&quot;editor&quot;: &quot;text&quot;, &quot;default&quot;: &quot;2026-09-01T00:00:00&quot;, &quot;tsType&quot;: &quot;string&quot;, &quot;section&quot;: &quot;Countdown&quot;}, &quot;showCountdown&quot;: {&quot;editor&quot;: &quot;boolean&quot;, &quot;default&quot;: true, &quot;tsType&quot;: &quot;boolean&quot;, &quot;section&quot;: &quot;Countdown&quot;}}">
+class Component extends DCLogic {
+  state = { now: Date.now() };
+
+  componentDidMount() {
+    this._t = setInterval(() => this.setState({ now: Date.now() }), 1000);
+  }
+  componentWillUnmount() {
+    clearInterval(this._t);
+  }
+
+  renderVals() {
+    const phone = this.props.phoneNumber ?? "+39 06 123 4567";
+    const openingDate = this.props.openingDate ?? "2026-09-01T00:00:00";
+    const target = new Date(openingDate).getTime();
+    const diff = Math.max(0, target - this.state.now);
+    const pad = n => String(n).padStart(2, "0");
+    const days = Math.floor(diff / 86400000);
+    const hours = Math.floor((diff % 86400000) / 3600000);
+    const minutes = Math.floor((diff % 3600000) / 60000);
+    const seconds = Math.floor((diff % 60000) / 1000);
+
+    return {
+      phoneDisplay: phone,
+      telHref: "tel:" + phone.replace(/[^0-9+]/g, ""),
+      mapsHref: "https://www.google.com/maps/search/?api=1&query=" + encodeURIComponent("Via Emilia Romagna 39, Genzano di Roma"),
+      showCountdown: this.props.showCountdown ?? true,
+      countdown: { days: pad(days), hours: pad(hours), minutes: pad(minutes), seconds: pad(seconds) },
+      year: new Date().getFullYear()
+    };
+  }
+}
+
+</script>
+</body>
+</html>
